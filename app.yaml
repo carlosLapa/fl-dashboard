@@ -24,3 +24,6 @@ services:
       - key: SLACK_NOTIFICATION_TYPES
         value: TAREFA_ATRIBUIDA,TAREFA_STATUS_ALTERADO,PROJETO_CONCLUIDO,TAREFA_CONCLUIDA
         scope: RUN_TIME
+      - key: JAVA_TOOL_OPTIONS
+        value: "-XX:-UseBASE64Intrinsics"
+        scope: RUN_TIME
