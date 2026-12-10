@@ -29,6 +29,7 @@
     "compression": "^1.8.2",
     "follow-redirects": "^1.16.1",
     "websocket-driver": ">=0.8.1",
+    "cross-spawn": "^7.1.2",
     "jsdom": {
       "ws": "^7.5.11"
     }
